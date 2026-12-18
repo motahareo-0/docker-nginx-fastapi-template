@@ -2,3 +2,4 @@
 certbot/conf/
 certbot/www/
 *.log
+.idea
